@@ -1,0 +1,1 @@
+const STORE_KEY='delivery-helper-v1-real';const Storage={load(){const raw=localStorage.getItem(STORE_KEY);if(raw)return JSON.parse(raw);return{shiftStart:null,currentOrder:null,orders:[],waitPoints:[]}},save(state){localStorage.setItem(STORE_KEY,JSON.stringify(state))}};
